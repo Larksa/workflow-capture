@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project specific
+*.log
+.env
+.env.local
+
+# User data (never commit)
+saved_sessions/*.json
+!saved_sessions/.gitkeep
+recordings/*.json
+!recordings/.gitkeep
+
+# Examples (keep samples only)
+!examples/*.json
+!examples/*.xlsx
+
+# Temporary files
+*.tmp
+*.bak
+.cache/

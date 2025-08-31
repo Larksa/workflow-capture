@@ -1,0 +1,37 @@
+# Process Capture Simple - Locked Requirements
+# Exact versions from working v2.0-voice-excel-screenshot-working
+# Generated: 2025-08-31
+# Python: 3.9+
+
+# Core Dependencies
+pynput==1.8.1
+websockets==11.0.3
+
+# Voice Annotation Dependencies
+python-dotenv==1.0.0
+openai==1.101.0
+SpeechRecognition==3.14.3
+PyAudio==0.2.14  # Requires: brew install portaudio
+
+# Excel Processing
+pandas==2.3.2
+openpyxl==3.1.2
+
+# Browser Automation (for replay)
+playwright==1.54.0
+
+# Optional but recommended
+pyperclip==1.8.2  # Clipboard access
+
+# Installation Notes:
+# 1. macOS users must install portaudio first:
+#    brew install portaudio
+#
+# 2. Then install all packages:
+#    pip install -r requirements-lock.txt
+#
+# 3. Install Playwright browsers:
+#    python -m playwright install chromium
+#
+# 4. If PyAudio fails, try:
+#    CFLAGS="-I/opt/homebrew/include" LDFLAGS="-L/opt/homebrew/lib" pip install PyAudio==0.2.14

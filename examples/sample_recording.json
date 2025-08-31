@@ -1,0 +1,94 @@
+{
+  "metadata": {
+    "name": "voice-excel-screenshot",
+    "description": "",
+    "timestamp": "2025-08-31T10:47:04.832717",
+    "date": "2025-08-31",
+    "time": "10:47:04",
+    "duration": "1m 9s",
+    "session": "LaneCoveTennis",
+    "events_count": 8,
+    "event_summary": {
+      "recording_started": 1,
+      "browser_click": 2,
+      "screenshot": 1,
+      "voice_annotation": 1,
+      "copy": 1,
+      "paste": 1,
+      "recording_stopped": 1
+    }
+  },
+  "session": "LaneCoveTennis",
+  "session_file": "saved_sessions/LaneCoveTennis_session.json",
+  "events": [
+    {
+      "type": "recording_started",
+      "session": "LaneCoveTennis",
+      "timestamp": "2025-08-31T10:45:33.957033",
+      "time_since_last": 0
+    },
+    {
+      "type": "browser_click",
+      "selector": "#ctl00_Contentmain_CancelButton",
+      "url": "https://lctc.tennisbcs.com.au/Applns/Bookings/Bookmake.aspx?TimeID=12:30%20PM&ComplexID=LCTC&DateID=3/09/2025&CourtID=1&CustID=Available",
+      "xpath": "//*[@id=\"ctl00_Contentmain_CancelButton\"]",
+      "tagName": "input",
+      "timestamp": "2025-08-31T10:45:39.946610",
+      "time_since_last": 5.99
+    },
+    {
+      "type": "browser_click",
+      "selector": "#divPrint",
+      "text": "//<![CDATA[\nSys.WebForms.PageRequestManager._initialize('ctl00$Contentmain$Sc",
+      "url": "https://lctc.tennisbcs.com.au/Applns/Bookings/Bookdisp2.aspx?ComplexID=LCTC&CourtID=1&DateID=3/09/2025#MOVEHERE",
+      "xpath": "//*[@id=\"divPrint\"]",
+      "tagName": "div",
+      "timestamp": "2025-08-31T10:45:53.361343",
+      "time_since_last": 13.415
+    },
+    {
+      "type": "screenshot",
+      "timestamp": "2025-08-31T10:45:55.977249",
+      "file": "/Users/andrewlarkey/Desktop/Screenshot 2025-08-31 at 10.45.50 am.png",
+      "filename": "Screenshot 2025-08-31 at 10.45.50 am.png",
+      "time_since_last": 2.616
+    },
+    {
+      "type": "voice_annotation",
+      "text": "I've just captured the screenshot that shows I want to book the 12.30 p.m. slot in this table where it says available. You can see the other choices are permanent, member, blocked, coach. So it's important that we detect that it's actually got the available.",
+      "timestamp": "2025-08-31T10:46:24.471824",
+      "duration": 24.32,
+      "time_since_last": 28.496
+    },
+    {
+      "type": "copy",
+      "timestamp": "2025-08-31T10:46:32.398021",
+      "time_since_last": 7.925,
+      "office_context": {
+        "application": "Excel",
+        "cell": "$O$5",
+        "value": "rajani.kondameedi1@det.nsw.edu.au",
+        "formula": "rajani.kondameedi1@det.nsw.edu.au",
+        "sheet": "output_20250829_133054",
+        "workbook": "output_20250829_133054.csv",
+        "workbook_path": "/Users/andrewlarkey/Github-copilot-test/Wordpress-Ticket-Automation/output_20250829_133054.csv",
+        "selection_range": "$O$5",
+        "selection_values": "rajani.kondameedi1@det.nsw.edu.au"
+      }
+    },
+    {
+      "type": "paste",
+      "timestamp": "2025-08-31T10:46:36.631763",
+      "browser_context": {
+        "url": "https://lctc.tennisbcs.com.au/Applns/Bookings/Bookdisp2.aspx?ComplexID=LCTC&CourtID=1&DateID=3/09/2025#MOVEHERE",
+        "selector": "#divPrint"
+      },
+      "time_since_last": 4.234
+    },
+    {
+      "type": "recording_stopped",
+      "timestamp": "2025-08-31T10:46:43.071357",
+      "time_since_last": 6.44
+    }
+  ]
+}
